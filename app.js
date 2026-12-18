@@ -14,12 +14,12 @@ const WEIGHTS = { depth: 20, fresh: 15, sun: 20, wind: 10, temp: 5, travel: 20, 
 const FACTOR_LABEL = { depth: 'Snow depth', fresh: 'Fresh snow', sun: 'Sunshine', wind: 'Wind', temp: 'Temperature', travel: 'Travel time', price: 'Day pass', size: 'Piste km' };
 
 const DEFAULT_FILTERS = {
-  mode: 'train', maxTravel: 300, minSun: 0, maxGust: 120, noRain: false,
+  mode: 'train', maxTravel: 300, minSun: 0, maxGust: 120, noRain: false, hideClosed: true,
   minDepth: 0, minFresh: 0, maxPrice: 130, minKm: 0, sort: 'score', keepMissing: true,
 };
 
 const state = {
-  resorts: [], resortsMeta: {}, snow: null, snowError: null,
+  resorts: [], resortsMeta: {}, snow: null, snowError: null, lifts: null, liftsError: null,
   forecast: null, forecastError: null, forecastLoading: true,
   days: [], day: 0, open: null,
   filters: loadFilters(),
@@ -206,6 +206,33 @@ function measuredFor(r) {
   return res;
 }
 
+/* Open lifts / pistes from LiftRadar (data/lifts.json, fetched hourly by the Action).
+ * Areas of one resort are summed only when every area has a usable report. */
+function liftsFor(r) {
+  const ids = r.liftradar?.ids || [];
+  const L = state.lifts;
+  const out = { covered: ids.length > 0, areas: [], lifts: { v: null }, slopes: { v: null }, slopesKm: { v: null }, status: null };
+  if (!ids.length || !L?.areas) return out;
+  out.areas = ids.map((id) => ({ id, ...(L.areas[id] || { name: id, error: 'not in lifts.json' }) }));
+  const usable = (a) => !a.error && a.status && a.status !== 'no_report' && a.lifts && isNum(a.lifts.total);
+  const ok = out.areas.every(usable);
+  const times = out.areas.map((a) => a.lifts_updated_at || a.fetched_at).filter(Boolean).sort();
+  const meta = {
+    src: 'LiftRadar' + (out.areas.some((a) => a.attribution_required?.length) ? ' · data: ' + [...new Set(out.areas.flatMap((a) => a.attribution_required || []))].map(hostOf).join(', ') : ''),
+    url: out.areas.length === 1 ? out.areas[0].url : 'https://liftradar.eu/api',
+    time: times[0] || null, timeLabel: 'reported',
+    note: (out.areas.length > 1 ? `sum of ${out.areas.map((a) => a.name || a.id).join(', ')}; ` : '') + (L.checked_at ? `fetched ${fmtTime(L.checked_at)}; ` : '') + 'unofficial, can be late or wrong',
+  };
+  if (ok) {
+    const sum = (f) => out.areas.reduce((t, a) => t + f(a), 0);
+    out.lifts = { v: `${sum((a) => a.lifts.open || 0)} / ${sum((a) => a.lifts.total)}`, open: sum((a) => a.lifts.open || 0), total: sum((a) => a.lifts.total), ...meta };
+    if (out.areas.every((a) => a.slopes && isNum(a.slopes.total))) out.slopes = { v: `${sum((a) => a.slopes.open || 0)} / ${sum((a) => a.slopes.total)}`, ...meta };
+    if (out.areas.every((a) => a.slopes && isNum(a.slopes.open_km) && isNum(a.slopes.total_km))) out.slopesKm = { v: `${sum((a) => a.slopes.open_km).toFixed(1)} / ${sum((a) => a.slopes.total_km)}`, unit: 'km', ...meta };
+    out.status = out.areas.some((a) => a.status === 'open') ? 'open' : 'closed';
+  }
+  return out;
+}
+
 function travelFor(r, mode) {
   const t = mode === 'car' ? r.car : r.train;
   if (!t) return { v: null };
@@ -226,6 +253,7 @@ function compute(r, i) {
   const date = state.days[state.day];
   const f = forecastFor(i, date);
   const m = measuredFor(r);
+  const lifts = liftsFor(r);
   const travel = travelFor(r, state.filters.mode);
   const price = priceFor(r);
   const km = staticVal(r.pistes_km, 'km');
@@ -248,7 +276,7 @@ function compute(r, i) {
   const hasWeather = !!f && ['sun', 'wind', 'temp'].some((k) => k in s);
   const score = hasWeather && wsum > 0 ? Math.round((acc / wsum) * 100) : null;
 
-  return { r, i, f, m, depth, travel, price, km, parts: s, score, used: Object.keys(s).length };
+  return { r, i, f, m, lifts, depth, travel, price, km, parts: s, score, used: Object.keys(s).length };
 }
 
 /* ---------- filtering & sorting ---------- */
@@ -258,6 +286,7 @@ function passes(x) {
   if (F.maxTravel < 300 && !test(x.travel.v, (v) => v <= F.maxTravel)) return false;
   if (F.minSun > 0 && !test(x.f?.sun.v ?? null, (v) => v >= F.minSun)) return false;
   if (F.maxGust < 120 && !test(x.f?.gust.v ?? null, (v) => v <= F.maxGust)) return false;
+  if (F.hideClosed && state.day === 0 && x.lifts.status === 'closed') return false;
   if (F.noRain && !test(x.f?.code.v ?? null, (v) => !wx(v).rain)) return false;
   if (F.minDepth > 0 && !test(x.m.hs?.v ?? null, (v) => v >= F.minDepth)) return false;
   if (F.minFresh > 0 && !test(x.f?.fresh.v ?? null, (v) => v >= F.minFresh)) return false;
@@ -284,7 +313,7 @@ function sortItems(items) {
 
 function activeFilterCount() {
   const F = state.filters, D = DEFAULT_FILTERS;
-  return ['maxTravel', 'minSun', 'maxGust', 'noRain', 'minDepth', 'minFresh', 'maxPrice', 'minKm'].filter((k) => F[k] !== D[k]).length;
+  return ['maxTravel', 'minSun', 'maxGust', 'noRain', 'hideClosed', 'minDepth', 'minFresh', 'maxPrice', 'minKm'].filter((k) => F[k] !== D[k]).length;
 }
 
 /* ---------- rendering ---------- */
@@ -300,6 +329,17 @@ function renderDays() {
 
 function travelIcon() { return state.filters.mode === 'car' ? '🚗' : '🚆'; }
 
+function liftBadge(x) {
+  const L = x.lifts;
+  if (!L.covered) return '';
+  if (L.lifts.v === null) return ` · lifts ${ND}`;
+  const when = L.lifts.time ? ` (${fmtDate(L.lifts.time).replace(/ \d{4}$/, '')})` : '';
+  const t = esc(`${L.lifts.src} · reported ${fmtTime(L.lifts.time)} · ${L.lifts.note}`);
+  return L.status === 'closed'
+    ? ` · <span class="closed" title="${t}">closed${when}</span>`
+    : ` · <span title="${t}">${L.lifts.open}/${L.lifts.total} lifts${when}</span>`;
+}
+
 function row(x, rank) {
   const { r, f, m } = x;
   const w = wx(f?.code.v);
@@ -310,7 +350,7 @@ function row(x, rank) {
   return `<li class="item${open ? ' open' : ''}" id="r-${esc(r.id)}" data-id="${esc(r.id)}">
     <button type="button" class="sum" aria-expanded="${open}">
       <span class="rank">${rank}</span>
-      <span class="name">${esc(r.name)}<span class="sub">${x.travel.v !== null ? `${travelIcon()} ${fmtMin(x.travel.v)}` : `${travelIcon()} ${ND}`}${x.price.v !== null ? ` · CHF ${x.price.v}` : ` · pass ${ND}`}</span></span>
+      <span class="name">${esc(r.name)}<span class="sub">${x.travel.v !== null ? `${travelIcon()} ${fmtMin(x.travel.v)}` : `${travelIcon()} ${ND}`}${x.price.v !== null ? ` · CHF ${x.price.v}` : ` · pass ${ND}`}${liftBadge(x)}</span></span>
       <span class="wx" title="${esc(w.text)}${f?.code.src ? ' · ' + esc(titleOf(f.code)) : ''}">${w.icon}</span>
       <span class="metrics">
         <span title="${esc(f ? titleOf(f.tmax) : 'no data')}">${tmaxTxt}</span>
@@ -372,6 +412,16 @@ function details(x) {
       ${trow('Model snow depth', f ? f.modelDepth : fNA)}
     </table>
     ${f && f.gridElevation !== null ? `<p class="hint">Forecast point ${esc(loc.place || '')} (${loc.lat}, ${loc.lon}), model terrain height ${Math.round(f.gridElevation)} m. ${srcLink(loc.source, 'location source')}</p>` : ''}
+
+    <h3>Open lifts &amp; pistes (LiftRadar)</h3>
+    ${x.lifts.covered ? `<table>
+      ${trow('Lifts open / total', x.lifts.lifts)}
+      ${trow('Pistes open / total', x.lifts.slopes)}
+      ${trow('Piste km open / total', x.lifts.slopesKm)}
+    </table>
+    ${x.lifts.areas.length > 1 || x.lifts.lifts.v === null ? `<ul class="stations">${x.lifts.areas.map((a) => `<li><b>${esc(a.name || a.id)}</b>: ${a.error ? `<span class="nd">no data</span> (${esc(a.error)})` : a.status === 'no_report' ? '<span class="nd">no report</span>' : `${esc(a.status)}, lifts ${a.lifts?.open ?? 'no data'}/${a.lifts?.total ?? 'no data'}`} · ${srcLink(a.url, 'LiftRadar')}${a.lifts_updated_at ? ` · reported ${fmtTime(a.lifts_updated_at)}` : ''}</li>`).join('')}</ul>` : ''}
+    <p class="hint">Credit: <a href="https://liftradar.eu/" target="_blank" rel="noopener">LiftRadar</a> (CC BY 4.0), unofficial; Swiss reports mostly from <a href="https://infosnow.ch/" target="_blank" rel="noopener">infosnow.ch</a>. Confirm with the resort.</p>`
+      : '<p class="hint">Not covered by LiftRadar: check resort.</p>'}
 
     <h3>Measured snow (SLF IMIS)</h3>
     <table>
@@ -550,7 +600,8 @@ async function main() {
   }
   render();
   const snowP = loadJSON('data/snow.json').then((s) => { state.snow = s; }, (e) => { state.snowError = e.message; });
-  await Promise.all([snowP, loadForecast()]);
+  const liftsP = loadJSON('data/lifts.json').then((l) => { state.lifts = l; }, (e) => { state.liftsError = e.message; });
+  await Promise.all([snowP, liftsP, loadForecast()]);
   render();
 }
 

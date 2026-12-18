@@ -29,7 +29,7 @@
     <ol id="list" class="list"></ol>
     <footer class="foot">
       <p><b>How the ranking works.</b> Each resort gets a score from up to eight factors: snow depth (20), fresh snow (15), sunshine (20), wind (10), temperature (5), travel time (20), day pass (5), piste km (5). Missing factors are left out and the score says how many it used. Open the resort to see every number with its source.</p>
-      <p><b>Sources.</b> Forecast: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (MeteoSwiss ICON-CH2, falling back to ICON seamless), fetched live in your browser. Measured snow: <a href="https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/measured-values/" target="_blank" rel="noopener">SLF IMIS stations</a>, fetched every 30 min by a GitHub Action. Resort facts, prices and travel times: <a href="data/resorts.json">data/resorts.json</a>, with a source link per field. Open pistes/lifts: no open data source, so each resort links to its own report.</p>
+      <p><b>Sources.</b> Forecast: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (MeteoSwiss ICON-CH2, falling back to ICON seamless), fetched live in your browser. Measured snow: <a href="https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/measured-values/" target="_blank" rel="noopener">SLF IMIS stations</a>, fetched every 30 min by a GitHub Action. Resort facts, prices and travel times: <a href="data/resorts.json">data/resorts.json</a>, with a source link per field. Open lifts/pistes: <a href="https://liftradar.eu/" target="_blank" rel="noopener">LiftRadar</a> (CC BY 4.0, unofficial, data mostly from <a href="https://infosnow.ch/" target="_blank" rel="noopener">infosnow.ch</a>), fetched hourly by the Action, with the resort's report time; each resort also links to its own report.</p>
       <p id="snowMeta"></p>
     </footer>
   </section>
@@ -60,6 +60,7 @@
       <label class="range">Max wind gusts <output data-for="maxGust"></output>
         <input type="range" name="maxGust" min="20" max="120" step="10"></label>
       <label class="check"><input type="checkbox" name="noRain"> Hide resorts with rain forecast</label>
+      <label class="check"><input type="checkbox" name="hideClosed"> Hide resorts reported closed (today)</label>
     </fieldset>
 
     <fieldset>

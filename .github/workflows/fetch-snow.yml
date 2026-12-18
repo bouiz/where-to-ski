@@ -1,7 +1,8 @@
 name: fetch-snow
 
 # SLF's measurement API sends no CORS headers, so measured snow is fetched here
-# and committed as data/snow.json, which the static page reads.
+# and committed as data/snow.json, which the static page reads. Also fetches
+# open lifts/pistes from LiftRadar hourly into data/lifts.json.
 on:
   schedule:
     - cron: "*/30 * * * *"
@@ -11,6 +12,7 @@ on:
     paths:
       - scripts/fetch_snow.py
       - .github/workflows/fetch-snow.yml
+      - scripts/fetch_lifts.py
 
 permissions:
   contents: write
@@ -42,12 +44,16 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             python scripts/fetch_snow.py
-            if git diff --quiet -- data/snow.json; then
+            # LiftRadar asks for at most one read an hour: scheduled runs fetch it on the :00 run only.
+            if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$(date -u +%M)" -lt 30 ]; then
+              python scripts/fetch_lifts.py || echo "::warning::LiftRadar fetch failed"
+            fi
+            if git diff --quiet -- data/snow.json data/lifts.json; then
               echo "No change."
               exit 0
             fi
-            git add data/snow.json
-            git commit -q -m "Update measured snow data (SLF IMIS)"
+            git add data/snow.json data/lifts.json
+            git commit -q -m "Update snow (SLF IMIS) and lift data (LiftRadar)"
             git push origin HEAD:main && exit 0
             sleep $((i * 10))
           done

@@ -11,7 +11,7 @@
    "car: OSRM driving route from Zürich HB, free-flow (no traffic).",
    "train: shortest public-transport connection from Zürich HB on Mon 2026-12-21 departing from 07:30, via transport.opendata.ch.",
    "day_pass: adult 1-day pass; base or lowest \"from\" price for dynamic pricing (see note).",
-   "live_status (open pistes/lifts): no open machine-readable source; the app links to snow_report_url."
+   "liftradar.ids: LiftRadar areas whose open lifts/pistes are summed for this resort (data/lifts.json, fetched hourly by the Action)."
   ]
  },
  "resorts": [
@@ -79,7 +79,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "flumserberg"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "hoch-ybrig",
@@ -145,7 +151,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "hoch-ybrig"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "stoos",
@@ -211,7 +223,12 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [],
+    "note": "not covered by LiftRadar: check resort",
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "engelberg-titlis",
@@ -280,7 +297,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "engelberg-titlis"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "andermatt-sedrun-disentis",
@@ -347,7 +370,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "andermatt-sedrun-disentis"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "laax",
@@ -407,7 +436,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "laax"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "arosa-lenzerheide",
@@ -467,7 +502,14 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "arosa",
+     "lenzerheide"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "davos-klosters",
@@ -533,7 +575,17 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "parsenn",
+     "jakobshorn",
+     "madrisa",
+     "rinerhorn",
+     "schatzalp"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "st-moritz",
@@ -593,7 +645,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "st-moritz-corviglia"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "pizol",
@@ -659,7 +717,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "pizol"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "elm",
@@ -725,7 +789,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "elm"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "braunwald",
@@ -789,7 +859,12 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [],
+    "note": "not covered by LiftRadar: check resort",
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "toggenburg-chaeserrugg",
@@ -849,7 +924,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "chaeserrugg"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "toggenburg-wildhaus",
@@ -909,7 +990,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "wildhaus"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "soerenberg",
@@ -975,7 +1062,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "soerenberg"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "melchsee-frutt",
@@ -1041,7 +1134,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "melchsee-frutt"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "meiringen-hasliberg",
@@ -1107,7 +1206,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "meiringen-hasliberg"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "grindelwald-wengen",
@@ -1175,7 +1280,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "grindelwald-wengen"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "adelboden-lenk",
@@ -1241,7 +1352,14 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "adelboden",
+     "lenk"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "zermatt",
@@ -1308,7 +1426,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "zermatt"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "saas-fee",
@@ -1375,7 +1499,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "saas-fee"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   },
   {
    "id": "verbier",
@@ -1441,7 +1571,13 @@
     "source": "https://measurement-api.slf.ch/public/api/imis/stations",
     "checked": "2026-12-18"
    },
-   "live_status": null
+   "liftradar": {
+    "ids": [
+     "verbier"
+    ],
+    "source": "https://liftradar.eu/json/index.json",
+    "checked": "2026-12-18"
+   }
   }
  ]
 }
