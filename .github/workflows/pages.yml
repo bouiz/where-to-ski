@@ -1,0 +1,67 @@
+name: pages
+
+# Deploys the static site. Also runs after every fetch-snow run (commits made with
+# GITHUB_TOKEN do not trigger push workflows, workflow_run does).
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [fetch-snow]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - name: Build site folder
+        run: |
+          mkdir -p _site/data
+          cp index.html app.js style.css _site/
+          cp data/*.json _site/data/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Loads the live page in a real browser and fails if the forecast request
+  # from the browser does not succeed. Skipped for the 30-min snow updates.
+  smoke-test:
+    needs: deploy
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Browser test against the live site
+        run: node tests/smoke.mjs "${{ needs.deploy.outputs.page_url || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-screenshots
+          path: tests/out/

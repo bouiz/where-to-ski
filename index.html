@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where to ski</title>
+<meta name="description" content="Ranks Swiss ski resorts for a chosen day, for someone leaving from Zurich. Live forecast, measured snow, sources for every number.">
+<meta name="theme-color" content="#f6f7f8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛷</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1>Where to ski <span class="from">from Zurich</span></h1>
+    <button id="filterBtn" class="btn" type="button" aria-haspopup="dialog" aria-controls="filters">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 6h18M6 12h12M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      Filters<span id="filterCount" class="count" hidden></span>
+    </button>
+  </div>
+  <nav id="days" class="days" aria-label="Day"></nav>
+</header>
+
+<main class="layout">
+  <section class="mapwrap" aria-label="Map"><div id="map"></div></section>
+  <section class="listwrap">
+    <div id="status" class="status" role="status"></div>
+    <ol id="list" class="list"></ol>
+    <footer class="foot">
+      <p><b>How the ranking works.</b> Each resort gets a score from up to eight factors: snow depth (20), fresh snow (15), sunshine (20), wind (10), temperature (5), travel time (20), day pass (5), piste km (5). Missing factors are left out and the score says how many it used. Open the resort to see every number with its source.</p>
+      <p><b>Sources.</b> Forecast: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (MeteoSwiss ICON-CH2, falling back to ICON seamless), fetched live in your browser. Measured snow: <a href="https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/measured-values/" target="_blank" rel="noopener">SLF IMIS stations</a>, fetched every 30 min by a GitHub Action. Resort facts, prices and travel times: <a href="data/resorts.json">data/resorts.json</a>, with a source link per field. Open pistes/lifts: no open data source, so each resort links to its own report.</p>
+      <p id="snowMeta"></p>
+    </footer>
+  </section>
+</main>
+
+<dialog id="filters" class="sheet" aria-labelledby="filtersTitle">
+  <form method="dialog" id="filterForm">
+    <div class="sheethead">
+      <h2 id="filtersTitle">Filters</h2>
+      <button class="link" type="button" id="resetFilters">Reset</button>
+      <button class="btn" value="close">Done</button>
+    </div>
+
+    <fieldset>
+      <legend>Getting there</legend>
+      <div class="seg" role="radiogroup">
+        <label><input type="radio" name="mode" value="train" checked><span>🚆 Train</span></label>
+        <label><input type="radio" name="mode" value="car"><span>🚗 Car</span></label>
+      </div>
+      <label class="range">Max travel time <output data-for="maxTravel"></output>
+        <input type="range" name="maxTravel" min="60" max="300" step="15"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Weather</legend>
+      <label class="range">Min sunshine <output data-for="minSun"></output>
+        <input type="range" name="minSun" min="0" max="8" step="1"></label>
+      <label class="range">Max wind gusts <output data-for="maxGust"></output>
+        <input type="range" name="maxGust" min="20" max="120" step="10"></label>
+      <label class="check"><input type="checkbox" name="noRain"> Hide resorts with rain forecast</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Snow</legend>
+      <label class="range">Min snow depth (measured) <output data-for="minDepth"></output>
+        <input type="range" name="minDepth" min="0" max="200" step="10"></label>
+      <label class="range">Min fresh snow (forecast) <output data-for="minFresh"></output>
+        <input type="range" name="minFresh" min="0" max="50" step="5"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Resort</legend>
+      <label class="range">Max adult day pass <output data-for="maxPrice"></output>
+        <input type="range" name="maxPrice" min="40" max="130" step="5"></label>
+      <label class="range">Min piste km <output data-for="minKm"></output>
+        <input type="range" name="minKm" min="0" max="200" step="10"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Sort by</legend>
+      <select name="sort">
+        <option value="score">Best overall</option>
+        <option value="travel">Shortest travel</option>
+        <option value="depth">Most snow (measured)</option>
+        <option value="fresh">Most fresh snow</option>
+        <option value="sun">Most sunshine</option>
+        <option value="price">Cheapest pass</option>
+      </select>
+      <label class="check"><input type="checkbox" name="keepMissing" checked> Keep resorts with no data for a filter</label>
+    </fieldset>
+  </form>
+</dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js"></script>
+</body>
+</html>

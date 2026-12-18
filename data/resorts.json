@@ -1,0 +1,1447 @@
+{
+ "meta": {
+  "checked": "2026-12-18",
+  "origin": {
+   "name": "Zürich HB",
+   "lat": 47.3779,
+   "lon": 8.5403
+  },
+  "notes": [
+   "Every value has a source URL. null means it could not be verified: the app shows \"no data\".",
+   "car: OSRM driving route from Zürich HB, free-flow (no traffic).",
+   "train: shortest public-transport connection from Zürich HB on Mon 2026-12-21 departing from 07:30, via transport.opendata.ch.",
+   "day_pass: adult 1-day pass; base or lowest \"from\" price for dynamic pricing (see note).",
+   "live_status (open pistes/lifts): no open machine-readable source; the app links to snow_report_url."
+  ]
+ },
+ "resorts": [
+  {
+   "id": "flumserberg",
+   "name": "Flumserberg",
+   "location": {
+    "lat": 47.0804417,
+    "lon": 9.290257,
+    "place": "Prodalp (mid-mountain lift station, ~1600 m)",
+    "source": "https://www.openstreetmap.org/node/623021354"
+   },
+   "altitude": {
+    "base": 1220,
+    "top": 2222,
+    "source": "https://de.wikipedia.org/wiki/Flumserberg"
+   },
+   "pistes_km": {
+    "value": 65,
+    "source": "https://www.flumserberg.ch/en/company"
+   },
+   "lifts": {
+    "value": 17,
+    "source": "https://www.flumserberg.ch/en/company"
+   },
+   "official_site": "https://www.flumserberg.ch/en",
+   "snow_report_url": "https://www.flumserberg.ch/en/information/Open-facilities/Winter",
+   "webcams": [
+    "https://www.flumserberg.ch/en/information/Webcam"
+   ],
+   "day_pass": {
+    "chf": 72,
+    "note": "adult (20+) 1-day pass, fixed price, winter 2026/27: CHF 72 Mon-Fri, CHF 76 Sat/Sun/cantonal holidays",
+    "checked": "2026-12-18",
+    "source": "https://www.flumserberg.ch/en/information/Tickets-rates/Day-and-multi-day-ski-tickets"
+   },
+   "car": {
+    "km": 94,
+    "min": 74,
+    "to": "Flumserberg Tannenboden (BergJet valley station / parking)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.28089,47.093793?overview=false"
+   },
+   "train": {
+    "min": 81,
+    "station": "Flumserberg Tannenboden",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Flumserberg%20Tannenboden&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Altitudes 1220-2222 m are from German Wikipedia, which gives them as the range of the Flumserberg alp area (not explicitly 'ski area'); the official site gives no altitude range (its weather page only names stations Tannenboden 1400 m and Maschgenkamm 2020 m). The SeeJet gondola starts lower at Unterterzen (lake level), not counted as base. Train 81 min = 07:43 departure, 2 transfers; other morning connections 83-104 min. Official open-facilities page (server-rendered HTML) shows live lifts open x/17 and slopes x/65 km.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ENG2",
+      "label": "Fitteren",
+      "elevation": 2162,
+      "distance_km": 12.4
+     },
+     {
+      "code": "AMD2",
+      "label": "Bärenfall",
+      "elevation": 1610,
+      "distance_km": 14.8
+     }
+    ],
+    "method": "chosen by hand among the nearest SLF IMIS snow stations (see distance)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "hoch-ybrig",
+   "name": "Hoch-Ybrig",
+   "location": {
+    "lat": 47.011234,
+    "lon": 8.79032,
+    "place": "Seebli (central hub, top of 3S gondola from Weglosen, 1465 m)",
+    "source": "https://transport.opendata.ch/v1/locations?query=Hoch-Ybrig"
+   },
+   "altitude": {
+    "base": 1035,
+    "top": 1831,
+    "source": "https://www.hoch-ybrig.ch/winter/gebiet/betriebszeiten-anlagen/ ; https://de.wikipedia.org/wiki/Hoch-Ybrig"
+   },
+   "pistes_km": {
+    "value": 50,
+    "source": "https://www.zuerich.com/de/besuchen/natur/hoch-ybrig-ski-snowboard-paradies"
+   },
+   "lifts": {
+    "value": 13,
+    "source": "https://www.hoch-ybrig.ch/winter/gebiet/betriebszeiten-anlagen/"
+   },
+   "official_site": "https://www.hoch-ybrig.ch/winter/",
+   "snow_report_url": "https://www.hoch-ybrig.ch/winter/gebiet/schnee-pistenbericht/",
+   "webcams": [
+    "https://www.hoch-ybrig.ch/winter/gebiet/webcams/"
+   ],
+   "day_pass": {
+    "chf": 62,
+    "note": "adult 1-day pass (Tageskarte Erwachsene), fixed price; page links 'Preisliste Winter 2026/27'",
+    "checked": "2026-12-18",
+    "source": "https://www.hoch-ybrig.ch/winter/tarife/tages-nachmittagskarten/"
+   },
+   "car": {
+    "km": 56,
+    "min": 54,
+    "to": "Weglosen (3S gondola valley station, Unteriberg)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.808206,47.02017?overview=false"
+   },
+   "train": {
+    "min": 87,
+    "station": "Hoch-Ybrig, Talst. Weglosen",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Hoch-Ybrig%2C%20Talst.%20Weglosen&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Top 1831 m = highest top station (6-seat chair Hesisbol) in the official lift table. Base 1035 m = Weglosen per Wikipedia; the official table (3S top 1465 m, vertical 424 m) implies ~1041 m for the new 3S valley station. Lift count 13 = all facilities in the official table incl. 2 conveyor belts. Piste km NOT found on official site; 50 km is from Zurich Tourism (zuerich.com); some third-party sites give ~24 km, so treat as uncertain. Train: 87 min is the morning connection (07:43, 08:43); midday connections take 84 min.",
+   "imis": {
+    "stations": [
+     {
+      "code": "YBR2",
+      "label": "Wanne",
+      "elevation": 1701,
+      "distance_km": 3.8
+     },
+     {
+      "code": "MUO2",
+      "label": "Rupperslaui",
+      "elevation": 2083,
+      "distance_km": 8.8
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "stoos",
+   "name": "Stoos",
+   "location": {
+    "lat": 46.9773638,
+    "lon": 8.6666433,
+    "place": "Stoos village plateau (1305 m, hub of the Fronalpstock and Klingenstock chairlifts)",
+    "source": "https://www.openstreetmap.org/node/3148274685"
+   },
+   "altitude": {
+    "base": 1305,
+    "top": 1935,
+    "source": "https://de.wikipedia.org/wiki/Stoos"
+   },
+   "pistes_km": {
+    "value": 35,
+    "source": "https://freizeit.sbb.ch/de/stories/snownrail-stoos"
+   },
+   "lifts": {
+    "value": null,
+    "source": null
+   },
+   "official_site": "https://www.stoos.ch/de/",
+   "snow_report_url": "https://www.stoos.ch/de/pages/betriebsinfo",
+   "webcams": [
+    "https://www.stoos.ch/de/pages/webcams"
+   ],
+   "day_pass": {
+    "chf": null,
+    "note": "not verified: stoos.ch price pages (/de/pages/wintersportticket-preise) render prices client-side via JavaScript, so the 2026/27 adult day price could not be read from the fetched HTML",
+    "checked": "2026-12-18",
+    "source": "https://www.stoos.ch/de/pages/wintersportticket-preise"
+   },
+   "car": {
+    "km": 65,
+    "min": 52,
+    "to": "Schwyz, Stoosbahn valley station (Schlattli) - Stoos is car-free, continue by funicular",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.673432,46.991348?overview=false"
+   },
+   "train": {
+    "min": 102,
+    "station": "Stoos SZ",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Stoos%20SZ&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Official stoos.ch content is JS-rendered; facts not readable from server HTML. Altitudes from German Wikipedia (village 1305 m, ski area up to 1935 m Klingenstock; official stoos.ch page title also says '1300 m ü. M.'). Piste km from SBB Snow'n'Rail page (35 km). Lift count not verified: Wikipedia lists 3 chairlifts (2x Fronalpstock, 1x Klingenstock) and ski lifts Maggiweid, Sternegg, Holibrig, but no total incl. beginner lifts. Live status page also exists at https://www.stoos.ch/de/pages/live.",
+   "imis": {
+    "stations": [
+     {
+      "code": "MUO2",
+      "label": "Rupperslaui",
+      "elevation": 2083,
+      "distance_km": 7.4
+     },
+     {
+      "code": "SCA3",
+      "label": "Alpler Tor",
+      "elevation": 2338,
+      "distance_km": 12.8
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "engelberg-titlis",
+   "name": "Engelberg-Titlis",
+   "location": {
+    "lat": 46.7899955,
+    "lon": 8.390287,
+    "place": "Trübsee (mid-station, ~1800 m)",
+    "source": "https://www.openstreetmap.org/node/12409359568"
+   },
+   "altitude": {
+    "base": 1050,
+    "top": 3020,
+    "source": "https://snow.myswitzerland.com/snow_reports/engelberg-titlis-73/"
+   },
+   "pistes_km": {
+    "value": 82,
+    "source": "https://www.engelberg.ch/winter/ski-snowboard/"
+   },
+   "lifts": {
+    "value": 28,
+    "source": "https://snow.myswitzerland.com/snow_reports/engelberg-titlis-73/"
+   },
+   "official_site": "https://www.titlis.ch/de",
+   "snow_report_url": "https://www.engelberg.ch/offene-anlagen/",
+   "webcams": [
+    "https://www.engelberg.ch/webcams/",
+    "https://titlis.roundshot.com/titlis/",
+    "https://titlis.roundshot.com/alpstubli-truebsee/",
+    "https://titlis.roundshot.com/jochpass/"
+   ],
+   "day_pass": {
+    "chf": null,
+    "note": "dynamic pricing ('wer früh bucht, profitiert'), sold only via shop.titlis.ch, which was in maintenance mode when checked; titlis.ch itself blocked automated access (Vercel checkpoint). Partial-area alternative: Brunni & Klostermatte adult 1-day CHF 48 (same page). Season 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://www.engelberg.ch/bergbahnen/preise-winter/"
+   },
+   "car": {
+    "km": 86,
+    "min": 73,
+    "to": "Engelberg, Titlis valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.39561,46.816036?overview=false"
+   },
+   "train": {
+    "min": 103,
+    "station": "Engelberg",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Engelberg&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "titlis.ch (official lift company) could not be fetched (HTTP 429 Vercel security checkpoint), so facts come from the destination's official tourism site engelberg.ch (82 km pistes, top 3020 m) and Switzerland Tourism (base: 'Runs down to 1050 m'; 28 lifts in ski area, which includes Brunni/Fürenalp – the destination ski pass covers TITLIS + Brunni + Klostermatte + Fürenalp). Switzerland Tourism lists only 62.5 km of pistes vs 82 km on engelberg.ch. Engelberg station to Titlis valley station is a short walk/free shuttle; bus stop 'Engelberg, Titlisbahn' exists. Snow-report URL is the tourism 'Offene Anlagen' page (SisControl map https://www.siscontrol.ch/e014/sismap/engelberg/2).",
+   "imis": {
+    "stations": [
+     {
+      "code": "TIT2",
+      "label": "Titlisboden",
+      "elevation": 2149,
+      "distance_km": 1.5
+     },
+     {
+      "code": "GAD2",
+      "label": "Gschletteregg",
+      "elevation": 2063,
+      "distance_km": 5.1
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "andermatt-sedrun-disentis",
+   "name": "Andermatt-Sedrun-Disentis",
+   "location": {
+    "lat": 46.642673,
+    "lon": 8.607091,
+    "place": "Nätschen (mid-station of the Gütsch-Express gondola above Andermatt, ~1850 m)",
+    "source": "https://transport.opendata.ch/v1/locations?query=N%C3%A4tschen"
+   },
+   "altitude": {
+    "base": 1437,
+    "top": 2962,
+    "source": "https://de.wikipedia.org/wiki/Gemsstock"
+   },
+   "pistes_km": {
+    "value": 180,
+    "source": "https://www.andermatt-sedrun-disentis.ch/de/stories/skipass-kaufen"
+   },
+   "lifts": {
+    "value": 33,
+    "source": "https://www.andermatt-sedrun-disentis.ch/de/stories/skipass-kaufen"
+   },
+   "official_site": "https://www.andermatt-sedrun-disentis.ch/",
+   "snow_report_url": "https://live.andermatt-sedrun-disentis.ch/start/alle",
+   "webcams": [
+    "https://live.andermatt-sedrun-disentis.ch/webcams?teilgebiet=alle",
+    "https://www.andermatt-sedrun-disentis.ch/andermatt/de/stories/webcams"
+   ],
+   "day_pass": {
+    "chf": 92,
+    "note": "adult 1-day pass, season 2026/27, not dynamic: 3 fixed prices: CHF 92 online until 23:59 the day before, CHF 96 bought on the ski day, CHF 99 on premium days (19.12.2026-03.01.2027 and 01.02.-07.03.2027). Prices load via JavaScript (read from the rendered page).",
+    "checked": "2026-12-18",
+    "source": "https://www.andermatt-sedrun-disentis.ch/en/stories/buy-skipass"
+   },
+   "car": {
+    "km": 109,
+    "min": 89,
+    "to": "Andermatt, Gütsch-Express valley station (Gondelbahn Gütsch)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.595368,46.637782?overview=false"
+   },
+   "train": {
+    "min": 121,
+    "station": "Andermatt",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Andermatt&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Altitudes: base 1437 m = Andermatt (Gemsstock cable car valley station), top 2962 m = Gemsstock summit, both from Wikipedia; the lift top station is just below the summit. The Sedrun/Disentis side has lower valley stations, not verified. The official live dashboard (live.andermatt-sedrun-disentis.ch/start/alle) listed 31 lifts on 2026-12-18, while the official ticket page says 33. Andermatt station is about 200 m from the Gütsch-Express valley station. OSRM routes do not account for winter pass closures; the route via Göschenen is open year-round.",
+   "imis": {
+    "stations": [
+     {
+      "code": "GOS3",
+      "label": "Gütsch",
+      "elevation": 2209,
+      "distance_km": 1.5
+     },
+     {
+      "code": "GOS2",
+      "label": "Rientallücke",
+      "elevation": 2325,
+      "distance_km": 3.9
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "laax",
+   "name": "Laax (Flims Laax Falera)",
+   "location": {
+    "lat": 46.835084,
+    "lon": 9.215655,
+    "place": "Crap Sogn Gion (central lift hub of the ski area, ~2228 m)",
+    "source": "https://transport.opendata.ch/v1/locations?query=Crap%20Sogn%20Gion"
+   },
+   "altitude": {
+    "base": 1100,
+    "top": 3018,
+    "source": "https://www.laax.com/de/ski-snowboard"
+   },
+   "pistes_km": {
+    "value": 216,
+    "source": "https://www.laax.com/de/ski-snowboard"
+   },
+   "lifts": {
+    "value": 30,
+    "source": "https://www.laax.com/de/ski-snowboard"
+   },
+   "official_site": "https://www.laax.com/",
+   "snow_report_url": "https://www.laax.com/de/weather",
+   "webcams": [
+    "https://www.laax.com/de/webcams"
+   ],
+   "day_pass": {
+    "chf": 76,
+    "note": "adult 1-day pass, dynamic pricing, from CHF 76 (price for 18.12.2026). The December 2026 calendar showed CHF 76-102. Season 2026/27. Prices load via JavaScript (read from the rendered shop page).",
+    "checked": "2026-12-18",
+    "source": "https://shop.laax.com/products/ski-daytickets"
+   },
+   "car": {
+    "km": 142,
+    "min": 102,
+    "to": "Laax Murschetg valley station (Talstation)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.26331,46.820198?overview=false"
+   },
+   "train": {
+    "min": 116,
+    "station": "Laax GR, Bergbahnen",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Laax%20GR%2C%20Bergbahnen&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "The same official page says 30 lifts in one place and 29 in another; shop.laax.com/home also says 216 km and 30 lifts. The graubuenden.ch resort page shows 216 km and 26 lifts. www.flimslaax.com is behind a bot-check page, so laax.com (official, Weisse Arena Gruppe) was used.",
+   "imis": {
+    "stations": [
+     {
+      "code": "CMA2",
+      "label": "La Fuorcla",
+      "elevation": 2325,
+      "distance_km": 2.8
+     }
+    ],
+    "method": "chosen by hand among the nearest SLF IMIS snow stations (see distance)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "arosa-lenzerheide",
+   "name": "Arosa Lenzerheide",
+   "location": {
+    "lat": 46.742843,
+    "lon": 9.573068,
+    "place": "Scharmoin (mid-station of the Rothorn cable car, Lenzerheide side, ~1900 m)",
+    "source": "https://transport.opendata.ch/v1/locations?query=Scharmoin"
+   },
+   "altitude": {
+    "base": 1229,
+    "top": 2865,
+    "source": "https://www.snowplaza.co.uk/switzerland/arosa-lenzerheide/"
+   },
+   "pistes_km": {
+    "value": 225,
+    "source": "https://arosalenzerheide.swiss/de/Skigebiet"
+   },
+   "lifts": {
+    "value": 43,
+    "source": "https://arosalenzerheide.swiss/de/Skigebiet"
+   },
+   "official_site": "https://arosalenzerheide.swiss/",
+   "snow_report_url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergbahnen/Wintersportbericht",
+   "webcams": [
+    "https://arosalenzerheide.swiss/de/Skigebiet/Aktuell/Webcams"
+   ],
+   "day_pass": {
+    "chf": 63,
+    "note": "1-day ski ticket (whole Arosa Lenzerheide area), dynamic pricing, from CHF 63. The calendar showed CHF 63-81 for 18.12.2026-03.01.2027: CHF 71 on 18.12, the lowest CHF 63 on 24.12.2026. The overview tile said 'from CHF 71.00'. The calendar does not label the age category; adult is presumed (adults = 27+ here). Season 2026/27. Prices load via JavaScript (read from the rendered page).",
+    "checked": "2026-12-18",
+    "source": "https://ticket.arosalenzerheide.swiss/en/1-day-ski-ticket_ticket_127"
+   },
+   "car": {
+    "km": 137,
+    "min": 104,
+    "to": "Lenzerheide, Rothornbahn valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.555739,46.740731?overview=false"
+   },
+   "train": {
+    "min": 114,
+    "station": "Lenzerheide/Lai, Rothornbahn",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Lenzerheide/Lai%2C%20Rothornbahn&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Top 2865 m is also on the official page (arosalenzerheide.swiss/de/Skigebiet). Base 1229 m comes only from third parties (snowplaza.co.uk; ch.wetter.com gives the same 1229-2865). The 43 lifts are the total in the official live-status widget; graubuenden.ch also says 225 km and 43 lifts. Car and train go to the Lenzerheide side; the Arosa side was not computed. The location is on the Lenzerheide side; Urdenfürggli (46.765709, 9.59861, 2546 m, de.wikipedia.org/wiki/Urdenf%C3%BCrggli) is the pass that links the two sides.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ROT3",
+      "label": "Plang Bi",
+      "elevation": 2495,
+      "distance_km": 2.6
+     }
+    ],
+    "method": "chosen by hand among the nearest SLF IMIS snow stations (see distance)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "davos-klosters",
+   "name": "Davos Klosters",
+   "location": {
+    "lat": 46.819405,
+    "lon": 9.823635,
+    "place": "Höhenweg (Parsennbahn mid-station, Parsenn)",
+    "source": "https://transport.opendata.ch/v1/locations?query=H%C3%B6henweg"
+   },
+   "altitude": {
+    "base": 1124,
+    "top": 2844,
+    "source": "https://www.snowplaza.co.uk/switzerland/davos-klosters/"
+   },
+   "pistes_km": {
+    "value": 300,
+    "source": "https://www.davos.ch/aktivitaeten/schneesport/ski-snowboard"
+   },
+   "lifts": {
+    "value": 57,
+    "source": "https://www.davos.ch/aktivitaeten/schneesport/ski-snowboard"
+   },
+   "official_site": "https://www.davosklostersmountains.ch/",
+   "snow_report_url": "https://www.davosklostersmountains.ch/de/mountains/winter/live-info/aktuelle-betriebsinfos",
+   "webcams": [
+    "https://www.davosklostersmountains.ch/de/mountains/winter/live-info/webcams"
+   ],
+   "day_pass": {
+    "chf": 87,
+    "note": "adult (18+) 1-day pass for Parsenn/Gotschna and Jakobshorn, fixed price, main season (Hauptsaison) 18.12.2026-29.03.2027. The regional pass for all Davos Klosters Mountains areas costs CHF 94. In the low season (20.11.-17.12.2026 and 30.03.-11.04.2027) the 1-day pass costs CHF 81. Not valid on the Schatzalp.",
+    "checked": "2026-12-18",
+    "source": "https://www.davosklostersmountains.ch/archiv/dkm/dokumente/b2b/winter/Hauptsaison_de.pdf"
+   },
+   "car": {
+    "km": 147,
+    "min": 115,
+    "to": "Davos Dorf, Parsennbahn valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.839077,46.808597?overview=false"
+   },
+   "train": {
+    "min": 138,
+    "station": "Davos Dorf, Parsennbahn",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Davos%20Dorf%2C%20Parsennbahn&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "300 km and 57 lifts cover all six Davos Klosters areas (Parsenn, Jakobshorn, Madrisa, Rinerhorn, Pischa, Schatzalp); Parsenn alone has about 97 piste km (official DKM Parsenn page). Top 2844 m (Weissfluhgipfel) is confirmed on the official page davosklostersmountains.ch/de/mountains/berge/parsenn. Base 1124 m (Klosters) is from snowplaza only. Parsenn can also be reached from Klosters (Gotschnabahn): by train to Klosters Platz the shortest trip is 110 min (https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Klosters%20Platz&date=2026-12-21&time=07:30&limit=4), and by car 138 km / 110 min to the Gotschnabahn (https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.880435,46.868965?overview=false). The train station Davos Dorf is 135 min away, next to the Parsennbahn.",
+   "imis": {
+    "stations": [
+     {
+      "code": "WFJ2",
+      "label": "Weissfluhjoch",
+      "elevation": 2536,
+      "distance_km": 1.6
+     },
+     {
+      "code": "PAR2",
+      "label": "Kreuzweg",
+      "elevation": 2290,
+      "distance_km": 3.9
+     }
+    ],
+    "method": "chosen by hand among the nearest SLF IMIS snow stations (see distance)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "st-moritz",
+   "name": "St. Moritz (Corviglia)",
+   "location": {
+    "lat": 46.508008,
+    "lon": 9.818433,
+    "place": "Corviglia (top of the Chantarella-Corviglia funicular / Piz Nair cable car valley station, ~2486 m)",
+    "source": "https://transport.opendata.ch/v1/locations?query=Corviglia"
+   },
+   "altitude": {
+    "base": null,
+    "top": 3057,
+    "source": "https://www.stmoritz.com/en/directory/mountains/corviglia"
+   },
+   "pistes_km": {
+    "value": 155,
+    "source": "https://www.mountains.ch/de/winter/ski-and-snowboard"
+   },
+   "lifts": {
+    "value": 24,
+    "source": "https://www.mountains.ch/de/winter/ski-and-snowboard"
+   },
+   "official_site": "https://www.mountains.ch/",
+   "snow_report_url": "https://www.mountains.ch/de/anlagen",
+   "webcams": [
+    "https://www.mountains.ch/de/webcam"
+   ],
+   "day_pass": {
+    "chf": 71.5,
+    "note": "1-day pass 'Gesamtes Oberengadin' (Engadin St. Moritz: Corviglia, Corvatsch, Diavolezza/Lagalb and others, local public transport included), dynamic 'Snow-Deal' pricing, from CHF 71.50. The calendar showed CHF 71.50-113 for 18.12.2026-10.01.2027: CHF 82.50 on 18.12, the lowest CHF 71.50 on 10.01.2027. The calendar does not label the age category; adult (18+) is presumed. Prices load via JavaScript (read from the rendered page).",
+    "checked": "2026-12-18",
+    "source": "https://booking.engadin.ch/de/skitickets/tages--und-mehrtageskarten"
+   },
+   "car": {
+    "km": 204,
+    "min": 164,
+    "to": "St. Moritz Dorf, Chantarella-Corviglia funicular valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.83763,46.49882?overview=false"
+   },
+   "train": {
+    "min": 196,
+    "station": "St. Moritz (Standseilbahn)",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=St.%20Moritz%20%28Standseilbahn%29&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Base altitude not verified: no stated ski-area base found (the official webcam page lists Marguns valley station at 1753 m, not used). Top 3057 m (Piz Nair) is from stmoritz.com. Base 1753 m is the altitude the official webcam page (https://www.mountains.ch/de/webcam) lists for 'Marguns - Talstation' (Celerina); it is a webcam altitude, not a stated base altitude, and the St. Moritz Dorf funicular base was not verified. The 155 km and 24 lifts are for Corviglia only (stmoritz.com says the same; graubuenden.ch says 164 km and 24 lifts); the Engadin St. Moritz pass covers more areas, but their total was not verified. Train: two of the four results ended at 'St. Moritz, Schulhausplatz' instead (shortest 193 min); 196 min is the shortest to the requested stop. To 'St. Moritz' railway station the shortest is 185 min. OSRM car time does not account for the Julier/Albula winter conditions.",
+   "imis": {
+    "stations": [
+     {
+      "code": "BEV2",
+      "label": "Valetta",
+      "elevation": 2512,
+      "distance_km": 3.8
+     }
+    ],
+    "method": "chosen by hand among the nearest SLF IMIS snow stations (see distance)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "pizol",
+   "name": "Pizol (Bad Ragaz - Wangs)",
+   "location": {
+    "lat": 46.9894085,
+    "lon": 9.4641886,
+    "place": "Pardiel (mid-mountain hub, top of gondola from Bad Ragaz, ~1626 m)",
+    "source": "https://www.openstreetmap.org/node/4301387458"
+   },
+   "altitude": {
+    "base": 509,
+    "top": 2226,
+    "source": "https://pizol.com/wp-content/uploads/2025/11/Wintersprospekt_2025_web.pdf"
+   },
+   "pistes_km": {
+    "value": 53,
+    "source": "https://pizol.com/"
+   },
+   "lifts": {
+    "value": 12,
+    "source": "https://pizol.com/"
+   },
+   "official_site": "https://pizol.com/",
+   "snow_report_url": "https://pizol.com/winter/wintersportbericht/",
+   "webcams": [
+    "https://pizol.com/aktuell/webcam/"
+   ],
+   "day_pass": {
+    "chf": 62,
+    "note": "seasonal (static by date) pricing, winter 2026/27: adult 1-day pass from CHF 62, max CHF 74 in peak season (examples on page: Mon 30.11 CHF 62, Sat 5.12 CHF 69, Sun 20.12 CHF 72, Sat 6.02 CHF 74)",
+    "checked": "2026-12-18",
+    "source": "https://pizol.com/planen-buchen/preise-tarife/wintersaison/"
+   },
+   "car": {
+    "km": 94,
+    "min": 70,
+    "to": "Wangs, Pizolbahnen valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.432212,47.028823?overview=false"
+   },
+   "train": {
+    "min": 71,
+    "station": "Wangs, Talstation Pizolbahn",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Wangs%2C%20Talstation%20Pizolbahn&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Altitudes from the official winter brochure 2025/26 piste map: Wangs 509 m (valley station) to Laufböden 2226 m (top of Pardiel-Laufböden chair; bergbahnen.org ropeway 2024 also gives 2226 m). The valley run to Wangs needs natural snow, so the regularly skiable base is higher (Furt 1522 m / Pardiel 1626 m). Piste km: homepage text says 'über 53 Kilometer' while its live widget shows a total of 54 km and the 2025/26 brochure says 'rund 50'. Alternative access from Bad Ragaz: car 100 km/73 min, train 81 min to 'Bad Ragaz, Pizolbahn'. Homepage on 2026-12-18 said 'Bitte über Wangs anreisen'. Live lift/piste status is also served by infosnow.ch (APG) id=47: https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=map-wi",
+   "imis": {
+    "stations": [
+     {
+      "code": "TAM2",
+      "label": "Wildsee",
+      "elevation": 2468,
+      "distance_km": 6.0
+     },
+     {
+      "code": "TAM3",
+      "label": "Schaftäli",
+      "elevation": 2166,
+      "distance_km": 11.0
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "elm",
+   "name": "Elm",
+   "location": {
+    "lat": 46.9219717,
+    "lon": 9.1542662,
+    "place": "Ämpächli (mid-mountain hub, top of gondola from Elm, 1486 m)",
+    "source": "https://www.openstreetmap.org/node/8224668250"
+   },
+   "altitude": {
+    "base": 1020,
+    "top": 2105,
+    "source": "https://sportbahnenelm.ch/de/winter/aktivitaeten/pistenspass.html ; https://www.bergbahnen.org/en/database/ropeway/2058/"
+   },
+   "pistes_km": {
+    "value": 40,
+    "source": "https://sportbahnenelm.ch/de/winter/pistenplan.html"
+   },
+   "lifts": {
+    "value": null,
+    "source": null
+   },
+   "official_site": "https://sportbahnenelm.ch/de/",
+   "snow_report_url": "https://sportbahnenelm.ch/de/sportbahnen-elm/live-status.html",
+   "webcams": [
+    "https://sportbahnenelm.ch/de/sportbahnen-elm/webcams.html"
+   ],
+   "day_pass": {
+    "chf": 59,
+    "note": "adult (20+) 1-day pass, fixed price, Wintertarife 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://sportbahnenelm.ch/de/winter/tarife-2/tarife-allgemein.html"
+   },
+   "car": {
+    "km": 91,
+    "min": 79,
+    "to": "Elm, Sportbahnen (gondola valley station)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.162214,46.913325?overview=false"
+   },
+   "train": {
+    "min": 101,
+    "station": "Elm, Sportbahnen",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Elm%2C%20Sportbahnen&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Top 2105 m from official page ('Wintersport bis auf 2'105 m ü. M.'). Base 1020 m = valley station of gondola Elm-Ämpächli per bergbahnen.org (a valley run exists, now snowmaking-equipped per official FAQ); Wikipedia describes the ski area itself as roughly 1500-2100 m. Lift count not stated on official site; the operating-hours page names gondola Elm-Ämpächli, chair Schabell, chair Pleus, ski lifts Bischof and Ämpächli, plus Kinder-Arena (3 magic carpets + practice lift). Live status page is JS-rendered.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ELM2",
+      "label": "Chüebodensee",
+      "elevation": 2058,
+      "distance_km": 2.0
+     },
+     {
+      "code": "ENG2",
+      "label": "Fitteren",
+      "elevation": 2162,
+      "distance_km": 8.3
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "braunwald",
+   "name": "Braunwald",
+   "location": {
+    "lat": 46.9498003,
+    "lon": 8.9943976,
+    "place": "Grotzenbüel (mid-mountain hub, top of gondola Hüttenberg-Grotzenbüel, ~1561 m)",
+    "source": "https://www.openstreetmap.org/node/8376129857"
+   },
+   "altitude": {
+    "base": 1236,
+    "top": 1904,
+    "source": "https://www.bergbahnen.org/en/database/ropeway/2043/ ; https://www.bergbahnen.org/en/database/ropeway/2832/"
+   },
+   "pistes_km": {
+    "value": null,
+    "source": null
+   },
+   "lifts": {
+    "value": null,
+    "source": null
+   },
+   "official_site": "https://braunwald.ch/",
+   "snow_report_url": null,
+   "webcams": [],
+   "day_pass": {
+    "chf": null,
+    "note": "not verified: braunwald.ch is behind a Cloudflare bot challenge (HTTP 403) and could not be fetched; third-party sites give conflicting prices",
+    "checked": "2026-12-18",
+    "source": null
+   },
+   "car": {
+    "km": 87,
+    "min": 77,
+    "to": "Linthal Braunwaldbahn (funicular valley station; Braunwald is car-free)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.002314,46.928541?overview=false"
+   },
+   "train": {
+    "min": 109,
+    "station": "Braunwald",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Braunwald&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Official site braunwald.ch (and glarnerland.ch) blocked by Cloudflare challenge, so snow report, webcam, price, piste km and lift count could not be verified (third-party figures conflict: 15-33 km, 8-9 lifts). Altitudes from the bergbahnen.org lift database, not official: base 1236 m = bottom of pulse gondola Braunwald-Hüttenberg (1990-today), top 1904 m = top of chairlift Braunwald-Kleiner Gumen (2007-today). Wikipedia gives Braunwald village at 1256 m. Train station 'Braunwald' = top of funicular from Linthal Braunwaldbahn; all 4 returned connections take 109 min.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ORT2",
+      "label": "Ortstock Matt",
+      "elevation": 1824,
+      "distance_km": 4.5
+     },
+     {
+      "code": "GLA2",
+      "label": "Guppen",
+      "elevation": 1632,
+      "distance_km": 6.2
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "toggenburg-chaeserrugg",
+   "name": "Toggenburg – Chäserrugg (Unterwasser / Alt St. Johann)",
+   "location": {
+    "lat": 47.1852542,
+    "lon": 9.3118283,
+    "place": "Iltios (top of Iltios funicular / base of Chäserrugg cable car, 1339 m)",
+    "source": "https://www.openstreetmap.org/node/243721698"
+   },
+   "altitude": {
+    "base": 900,
+    "top": 2262,
+    "source": "https://de.wikipedia.org/wiki/Skigebiet_Toggenburg"
+   },
+   "pistes_km": {
+    "value": 50,
+    "source": "https://www.chaeserrugg.ch/skifahren"
+   },
+   "lifts": {
+    "value": 9,
+    "source": "https://www.chaeserrugg.ch/de/informieren/toggenburg-bergbahnen/portrait"
+   },
+   "official_site": "https://www.chaeserrugg.ch/de",
+   "snow_report_url": "https://www.chaeserrugg.ch/de/schnee-pisten",
+   "webcams": [
+    "https://www.chaeserrugg.ch/de/webcam"
+   ],
+   "day_pass": {
+    "chf": null,
+    "note": "dynamic pricing (Best Time Ticket, Pricenow shop); the shop page only exposes a category-level 'from CHF 45' for all ski tickets (incl. 4-hour card / all ages), no adult 1-day 'from' price visible without JS; season 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://www.chaeserrugg.ch/de/best-time-ticket"
+   },
+   "car": {
+    "km": 93,
+    "min": 84,
+    "to": "Unterwasser, Iltiosbahn valley station",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.30925,47.194772?overview=false"
+   },
+   "train": {
+    "min": 107,
+    "station": "Unterwasser, Dorf",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Unterwasser%2C%20Dorf&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Toggenburg has been split into two separately ticketed ski areas since winter 2019/20 (Chäserrugg vs Wildhaus) per de.wikipedia Skigebiet_Toggenburg and chaeserrugg.ch ('ticket valid only in the Chäserrugg area'); hence two entries. Base 900 m is Wikipedia's lower bound for the whole Toggenburg area (Alt St. Johann); Iltios funicular valley station is 911 m (https://de.wikipedia.org/wiki/Standseilbahn_Unterwasser%E2%80%93Iltios). Top 2262 m also on chaeserrugg.ch. Lifts = 'neun Anlagen' operated by Toggenburg Bergbahnen (includes the Kombi-Bahn; kids' lifts may be excluded); Switzerland Tourism snow report lists 14 lifts and 40.7 piste km (https://snow.myswitzerland.com/snow_reports/chaeserrugg-toggenburg-203/). Snow/lift status content is a SisControl JS widget (https://www.siscontrol.ch/report/chaeserrugg).",
+   "imis": {
+    "stations": [
+     {
+      "code": "AMD2",
+      "label": "Bärenfall",
+      "elevation": 1610,
+      "distance_km": 12.6
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "toggenburg-wildhaus",
+   "name": "Toggenburg – Wildhaus",
+   "location": {
+    "lat": 47.1726781,
+    "lon": 9.3394562,
+    "place": "Gamsalp (chairlift station, mid/upper mountain)",
+    "source": "https://www.openstreetmap.org/node/32846510"
+   },
+   "altitude": {
+    "base": 1020,
+    "top": 2076,
+    "source": "https://wildhaus.ch/de/bergwinter/skigebiet-wildhaus.html"
+   },
+   "pistes_km": {
+    "value": 28,
+    "source": "https://wildhaus.ch/de/bergwinter/skigebiet-wildhaus.html"
+   },
+   "lifts": {
+    "value": 6,
+    "source": "https://wildhaus.ch/de/bergwinter/skigebiet-wildhaus.html"
+   },
+   "official_site": "https://wildhaus.ch/de/",
+   "snow_report_url": "https://wildhaus.ch/de/live/schnee-und-pistenbericht.html",
+   "webcams": [
+    "https://wildhaus.ch/de/live/webcam.html"
+   ],
+   "day_pass": {
+    "chf": 63,
+    "note": "adult (from 20 y) 1-day ski pass, fixed price, season 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://wildhaus.ch/de/planen-buchen/tarife/skipass-wildhaus.html"
+   },
+   "car": {
+    "km": 96,
+    "min": 87,
+    "to": "Talstation Wildhaus (Sesselbahn Wildhaus–Oberdorf)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;9.3422623,47.1988977?overview=false"
+   },
+   "train": {
+    "min": 115,
+    "station": "Wildhaus, Bergbahnen",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Wildhaus%2C%20Bergbahnen&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Separate ticket from Chäserrugg (see toggenburg-chaeserrugg note). Valley station coordinates from OSM way 223856501 (https://www.openstreetmap.org/way/223856501). Switzerland Tourism lists 28.1 km / 6 lifts (https://snow.myswitzerland.com/snow_reports/wildhaus-toggenburg-32/). If you want a single 'Toggenburg' entry, Switzerland Tourism also has a combined report (64.6 km total) at https://snow.myswitzerland.com/snow_reports/toggenburg-158/ – but there is no combined day pass.",
+   "imis": {
+    "stations": [
+     {
+      "code": "AMD2",
+      "label": "Bärenfall",
+      "elevation": 1610,
+      "distance_km": 14.6
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "soerenberg",
+   "name": "Sörenberg",
+   "location": {
+    "lat": 46.8091753,
+    "lon": 8.0264464,
+    "place": "Rossweid (top of Rossweid gondola, 1470 m)",
+    "source": "https://www.openstreetmap.org/node/6681904909"
+   },
+   "altitude": {
+    "base": 1166,
+    "top": 2348,
+    "source": "https://www.soerenberg.ch/de/infos-service/bergbahnen"
+   },
+   "pistes_km": {
+    "value": 42,
+    "source": "https://snow.myswitzerland.com/snow_reports/soerenberg-107/"
+   },
+   "lifts": {
+    "value": 17,
+    "source": "https://snow.myswitzerland.com/snow_reports/soerenberg-107/"
+   },
+   "official_site": "https://www.soerenberg.ch/de/",
+   "snow_report_url": "https://www.soerenberg.ch/de/infos-service/bergbahnen/pistenplan",
+   "webcams": [
+    "https://www.soerenberg.ch/de/webcams"
+   ],
+   "day_pass": {
+    "chf": 64,
+    "note": "adult (from 20 y) Tageskarte, valid from 19 Dec 2026, season 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://www.soerenberg.ch/de/infos-service/bergbahnen/preise-verguenstigungen"
+   },
+   "car": {
+    "km": 96,
+    "min": 94,
+    "to": "Sörenberg, Talstation Rossweid gondola",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.033939,46.82064?overview=false"
+   },
+   "train": {
+    "min": 107,
+    "station": "Sörenberg, Post",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=S%C3%B6renberg%2C%20Post&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Top 2348 m = Brienzer Rothorn cable car top station (official page). Base 1166 m is NOT on the official site: it is the 'resort' altitude in the Switzerland Tourism snow report (https://snow.myswitzerland.com/snow_reports/soerenberg-107/), which also gives upper runs at 2350 m. Official site does not state piste km or lift count; both from Switzerland Tourism (its live lift list shows only 12 lifts; the official ski page notes that drag lifts Rischli & Brunnenboden are not operated – text still says 'season 2025/26'). Season start per official piste page: 19 Dec 2026.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ROA2",
+      "label": "Rotschalp",
+      "elevation": 1875,
+      "distance_km": 4.6
+     },
+     {
+      "code": "SCB2",
+      "label": "Schönbüel",
+      "elevation": 1777,
+      "distance_km": 6.7
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "melchsee-frutt",
+   "name": "Melchsee-Frutt",
+   "location": {
+    "lat": 46.7741051,
+    "lon": 8.2695375,
+    "place": "Melchsee-Frutt plateau (1920 m)",
+    "source": "https://www.openstreetmap.org/node/12682009811"
+   },
+   "altitude": {
+    "base": 1080,
+    "top": 2225,
+    "source": "https://frutt.ch/anlagen-und-karte"
+   },
+   "pistes_km": {
+    "value": 36,
+    "source": "https://frutt.ch/planen-buchen/wintersport-tarife"
+   },
+   "lifts": {
+    "value": 16,
+    "source": "https://frutt.ch/planen-buchen/wintersport-tarife"
+   },
+   "official_site": "https://frutt.ch/winter",
+   "snow_report_url": "https://frutt.ch/anlagen-und-karte",
+   "webcams": [
+    "https://frutt.ch/wetter"
+   ],
+   "day_pass": {
+    "chf": 69,
+    "note": "adult (from 20 y) 'Sportpass für einen Tag', fixed price, valid 12.12.2026–04.04.2027 (season 2026/27)",
+    "checked": "2026-12-18",
+    "source": "https://frutt.ch/planen-buchen/wintersport-tarife"
+   },
+   "car": {
+    "km": 85,
+    "min": 76,
+    "to": "Stöckalp (Talstation gondola Stöckalp–Melchsee-Frutt)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.27899,46.802147?overview=false"
+   },
+   "train": {
+    "min": 105,
+    "station": "Stöckalp",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=St%C3%B6ckalp&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Official tariff page: '16 moderne Transportanlagen, 36 Kilometer Pisten und bis zu 2225' m. Base 1080 m = Talstation Stöckalp, top 2225 m = Balmeregghorn (official Anlagen page). Most skiing is on the plateau (1920 m); the run down to Stöckalp is often closed. Switzerland Tourism lists 39.6 km (https://snow.myswitzerland.com/snow_reports/melchsee-frutt-24/). Magic Pass valid.",
+   "imis": {
+    "stations": [
+     {
+      "code": "GAD2",
+      "label": "Gschletteregg",
+      "elevation": 2063,
+      "distance_km": 10.3
+     },
+     {
+      "code": "GUT2",
+      "label": "Homad",
+      "elevation": 2115,
+      "distance_km": 10.7
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "meiringen-hasliberg",
+   "name": "Meiringen-Hasliberg",
+   "location": {
+    "lat": 46.7498245,
+    "lon": 8.2363643,
+    "place": "Mägisalp (central gondola/lift hub)",
+    "source": "https://www.openstreetmap.org/node/9525580186"
+   },
+   "altitude": {
+    "base": null,
+    "top": 2250,
+    "source": "https://snow.myswitzerland.com/snow_reports/meiringen-hasliberg-225/"
+   },
+   "pistes_km": {
+    "value": 60,
+    "source": "https://meiringen-hasliberg.ch/Unternehmen/uber-uns"
+   },
+   "lifts": {
+    "value": 22,
+    "source": "https://snow.myswitzerland.com/snow_reports/meiringen-hasliberg-225/"
+   },
+   "official_site": "https://meiringen-hasliberg.ch/",
+   "snow_report_url": "https://meiringen-hasliberg.ch/Infos/heute-offen",
+   "webcams": [
+    "https://meiringen-hasliberg.ch/Infos/webcam"
+   ],
+   "day_pass": {
+    "chf": 65,
+    "note": "adult 1-day ski pass, fixed price, season 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://meiringen-hasliberg.ch/Infos/tarife"
+   },
+   "car": {
+    "km": 101,
+    "min": 87,
+    "to": "Meiringen, gondola valley station (Meiringen–Reuti)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.19206,46.728344?overview=false"
+   },
+   "train": {
+    "min": 126,
+    "station": "Meiringen",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Meiringen&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Official site says only 'rund 60 Pistenkilometer' and that the excursion + snow-sports area spans '600 und 2500 m.ü.M.' (homepage) – 600 m is Meiringen village (no piste), so base left null. Top 2250 m = 'upper runs' altitude in the Switzerland Tourism snow report; its 'resort' altitude is 1175 m. Lift count 22 from Switzerland Tourism 'Number of lifts in ski area' (its live list shows 16). Train: Meiringen station, gondola valley station ~5 min walk; by train Hasliberg Reuti, Gondelbahn takes 141 min (https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Hasliberg%20Reuti%2C%20Gondelbahn&date=2026-12-21&time=07:30&limit=4). Drivers may prefer parking at Hasliberg Twing or Reuti (not routed). Official status/'heute offen' page content loads via JS.",
+   "imis": {
+    "stations": [
+     {
+      "code": "GUT2",
+      "label": "Homad",
+      "elevation": 2115,
+      "distance_km": 8.8
+     },
+     {
+      "code": "SCB2",
+      "label": "Schönbüel",
+      "elevation": 1777,
+      "distance_km": 10.6
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "grindelwald-wengen",
+   "name": "Grindelwald-Wengen (Kleine Scheidegg-Männlichen)",
+   "location": {
+    "lat": 46.5852,
+    "lon": 7.9611,
+    "place": "Kleine Scheidegg (central pass between Grindelwald and Wengen)",
+    "source": "https://www.openstreetmap.org/node/240063640"
+   },
+   "altitude": {
+    "base": 1034,
+    "top": 2320,
+    "source": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/grindelwald-wengen/"
+   },
+   "pistes_km": {
+    "value": 103,
+    "source": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/grindelwald-wengen/"
+   },
+   "lifts": {
+    "value": 21,
+    "source": "https://www.jungfrau.ch/api/live-data/resort?locale=en"
+   },
+   "official_site": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/",
+   "snow_report_url": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/slope-report/",
+   "webcams": [
+    "https://www.jungfrau.ch/en-gb/live/webcams/",
+    "https://www.jungfrau.ch/en-gb/live/webcams/lauberhorn-kleine-scheidegg/",
+    "https://www.jungfrau.ch/en-gb/live/webcams/bergstation-maennlichen/"
+   ],
+   "day_pass": {
+    "chf": 79,
+    "note": "dynamic, from CHF 79 (Jungfrau Ski Pass, adult from age 20, 1 day, valid in all 3 Jungfrau ski areas); page says prices depend on start date and higher rates may apply at weekends and in high season; winter 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/buy-skipass/"
+   },
+   "car": {
+    "km": 135,
+    "min": 118,
+    "to": "Grindelwald Terminal (parking + Männlichen/Eiger Express valley station)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;8.017105,46.625507?overview=false"
+   },
+   "train": {
+    "min": 152,
+    "station": "Grindelwald Terminal",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Grindelwald%20Terminal&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Altitude and piste km are for the Grindelwald-Wengen area only (official page: '103 km Slopes 1034–2320 m above sea level'); the whole Jungfrau Ski Region (incl. First and Mürren-Schilthorn) has 213 km and '45 lifts & cable cars'. No official static lift count for Grindelwald-Wengen alone: 21 is lifts.total for resort 'grindelwald_wengen' in the official live-data JSON (fetched 2026-12-18, lastUpdated 2026-12-18T06:35:07Z); its liftsByType breakdown sums to 32 (incl. 13 rack-railway entries), so treat the lift count as uncertain. Wengen is car-free; car route is to Grindelwald side. FINDING: https://www.jungfrau.ch/api/live-data/resort?locale=en is official machine-readable JSON with open/total pistes (m) and lifts per area, valley/peak snow depth, and has 'access-control-allow-origin: *' (browser-callable).",
+   "imis": {
+    "stations": [
+     {
+      "code": "LHO2",
+      "label": "Russisprung",
+      "elevation": 2150,
+      "distance_km": 1.4
+     },
+     {
+      "code": "MAE2",
+      "label": "Itramen",
+      "elevation": 2162,
+      "distance_km": 3.9
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "adelboden-lenk",
+   "name": "Adelboden-Lenk",
+   "location": {
+    "lat": 46.453,
+    "lon": 7.4949,
+    "place": "Hahnenmoospass (centre of the Silleren-Hahnenmoos-Metsch main area)",
+    "source": "https://www.openstreetmap.org/node/3442801114"
+   },
+   "altitude": {
+    "base": 1075,
+    "top": 2200,
+    "source": "https://www.adelboden-lenk.ch/_default_upload_bucket/2024_25_Faktenblatt%20Skibetrieb_2024_25.pdf"
+   },
+   "pistes_km": {
+    "value": 159,
+    "source": "https://www.adelboden-lenk.ch/_default_upload_bucket/2024_25_Faktenblatt%20Skibetrieb_2024_25.pdf"
+   },
+   "lifts": {
+    "value": 37,
+    "source": "https://www.adelboden-lenk.ch/_default_upload_bucket/2024_25_Faktenblatt%20Skibetrieb_2024_25.pdf"
+   },
+   "official_site": "https://www.adelboden-lenk.ch/",
+   "snow_report_url": "https://www.adelboden-lenk.ch/en/Service/Lifts-and-pistes",
+   "webcams": [
+    "https://www.adelboden-lenk.ch/en/Service/Webcams"
+   ],
+   "day_pass": {
+    "chf": null,
+    "note": "dynamic pricing for winter ski tickets (official page: 'in Adelboden-Lenk gelten dynamische Preise für Skitickets'); prices only shown per date in the webshop, no 'from' price published. FAQ on https://www.adelboden-lenk.ch/dynamicpricing mentions 'In diesem Winter wurde ein Verkaufspreis von 85 Franken erzielt' (season not specified). Winter 2026/27.",
+    "checked": "2026-12-18",
+    "source": "https://www.adelboden-lenk.ch/tarife"
+   },
+   "car": {
+    "km": 185,
+    "min": 142,
+    "to": "Sillerenbahn valley station, Adelboden Oey",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;7.560428,46.487886?overview=false"
+   },
+   "train": {
+    "min": 150,
+    "station": "Adelboden Oey (Sillerenbahn)",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Adelboden%20Oey%20%28Sillerenbahn%29&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "Scope differs by source: fact sheet 2024/25 (Bergbahnen Adelboden-Lenk AG perimeter: Chuenisbärgli, Sillerenbühl, Hahnenmoos, Metsch, Betelberg) gives 37 Transportanlagen, 159 Pistenkilometer, 1075–2200 m (used above; no 2025/26 or 2026/27 fact sheet found). The connected main area alone is '85 kilometres in total' (https://www.adelboden-lenk.ch/en/Experience/Skiregion/Adelboden-Lenk); the whole region covered by the day ticket is 'almost 200 kilometres of slopes and 63 lifts' (https://www.adelboden-lenk.ch/en/Experience/Skiregion). Train time includes final walk from bus 230; to bus stop 'Adelboden, Oey' it is 144 min.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ADE2",
+      "label": "Engstligenalp",
+      "elevation": 2304,
+      "distance_km": 7.0
+     },
+     {
+      "code": "FAE2",
+      "label": "Färmel",
+      "elevation": 1971,
+      "distance_km": 7.5
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "zermatt",
+   "name": "Zermatt (Matterhorn Ski Paradise, Swiss side)",
+   "location": {
+    "lat": 45.9716,
+    "lon": 7.7216,
+    "place": "Trockener Steg (central lift hub, Matterhorn Glacier Paradise sector)",
+    "source": "https://www.openstreetmap.org/node/14306223179"
+   },
+   "altitude": {
+    "base": 1620,
+    "top": 3883,
+    "source": "https://www.matterhornparadise.ch/ZBAG/17-PDF/content/unternehmen/2025_EN-Factsheet%20ZBAG.pdf"
+   },
+   "pistes_km": {
+    "value": 200,
+    "source": "https://www.matterhornparadise.ch/ZBAG/17-PDF/content/unternehmen/2025_EN-Factsheet%20ZBAG.pdf"
+   },
+   "lifts": {
+    "value": 32,
+    "source": "https://www.matterhornparadise.ch/ZBAG/17-PDF/content/unternehmen/2025_EN-Factsheet%20ZBAG.pdf"
+   },
+   "official_site": "https://www.matterhornparadise.ch/en",
+   "snow_report_url": "https://www.matterhornparadise.ch/en/information/lifts-and-pistes",
+   "webcams": [
+    "https://www.matterhornparadise.ch/en/information/webcams"
+   ],
+   "day_pass": {
+    "chf": 89,
+    "note": "from CHF 89 (adult, 1 day, Zermatt only; International Zermatt-Cervinia from CHF 104), winter 2026/27. Page footnote: the lowest price is available only 01.11.2026–27.11.2026 and 19.04.2027–02.05.2027, so mid-season prices are higher (exact per-day price via the official price calculator).",
+    "checked": "2026-12-18",
+    "source": "https://www.matterhornparadise.ch/en/information/tickets-prices/ski-passes"
+   },
+   "car": {
+    "km": 252,
+    "min": 211,
+    "to": "Täsch (Matterhorn Terminal Täsch; Zermatt is car-free, continue by shuttle train)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;7.6735,46.4945;7.7556,46.3683;7.774506,46.067458?overview=false",
+    "note": "winter route via the Lötschberg car train Kandersteg–Goppenstein (OSRM includes the train crossing; waiting time not included). The direct OSRM route uses the Furka pass road, closed in winter. Ends at Täsch: continue by shuttle train to Zermatt."
+   },
+   "train": {
+    "min": 192,
+    "station": "Zermatt",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Zermatt&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "ZBAG fact sheet 2025: 'Slopes Zermatt 200km' (Cervinia/Valtournenche 160 km, total 360 km); lifts = 'Transport facilities Zermatt Bergbahnen AG 31' + 'Transport facilities Gornergrat Bahn 1' (Matterhorn Ski Paradise total 50; https://www.matterhornparadise.ch/en/experience/skiing says 52 lifts for the whole area). Lowest point '1'620 m.a.s.l (Valley station Zermatt)'; top used is Matterhorn Glacier Paradise 3883 m (Swiss side) — fact sheet's highest point 3'899 m is Gobba di Rollin. CAR WARNING: OSRM's route goes Andermatt–Furka pass road (closed in winter); in winter the realistic route uses the Furka (Realp–Oberwald) or Lötschberg car train, so the time is likely an underestimate and excludes the Täsch–Zermatt shuttle train. Train: Zermatt station; Sunnegga funicular is next to the station, Matterhorn Express valley station is further at the south end of the village.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ZER4",
+      "label": "Stafelalp",
+      "elevation": 2408,
+      "distance_km": 3.3
+     },
+     {
+      "code": "GOR2",
+      "label": "Gornergratsee",
+      "elevation": 2953,
+      "distance_km": 5.1
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "saas-fee",
+   "name": "Saas-Fee",
+   "location": {
+    "lat": 46.0854,
+    "lon": 7.9134,
+    "place": "Morenia (Alpin Express middle station)",
+    "source": "https://www.openstreetmap.org/node/288322520"
+   },
+   "altitude": {
+    "base": 1800,
+    "top": 3600,
+    "source": "https://en.wikipedia.org/wiki/Saas-Fee"
+   },
+   "pistes_km": {
+    "value": 101,
+    "source": "https://www.saas-fee.ch/en/open-lifts/saas-fee"
+   },
+   "lifts": {
+    "value": 23,
+    "source": "https://www.saas-fee.ch/en/open-lifts/saas-fee"
+   },
+   "official_site": "https://www.saas-fee.ch/en",
+   "snow_report_url": "https://www.saas-fee.ch/en/open-lifts/saas-fee",
+   "webcams": [
+    "https://www.saas-fee.ch/en/webcams"
+   ],
+   "day_pass": {
+    "chf": 86,
+    "note": "fixed price: Saas-Fee Pass (Saas-Fee & Saas-Almagell), adult (from 20 years), 1 day, tariffs winter 2026/27",
+    "checked": "2026-12-18",
+    "source": "https://www.saas-fee.ch/en/winter-in-the-saas-valley/ski-pass-prices/saas-fee"
+   },
+   "car": {
+    "km": 248,
+    "min": 208,
+    "to": "Saas-Fee car park (Parkhaus) at village entrance; village is car-free",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;7.6735,46.4945;7.7556,46.3683;7.931289,46.109786?overview=false",
+    "note": "winter route via the Lötschberg car train Kandersteg–Goppenstein (OSRM includes the train crossing; waiting time not included). The direct OSRM route uses the Furka pass road, closed in winter."
+   },
+   "train": {
+    "min": 182,
+    "station": "Saas-Fee, Busterminal",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Saas-Fee%2C%20Busterminal&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "No official total piste km for Saas-Fee alone was found: 101 is the SUM of the 35 slope lengths listed for Saas-Fee on the official status page (fetched 2026-12-18), not a published total; official Saastal-wide figure is '150 kilometres' between '3,600 and 1,500 m asl' (https://www.saas-fee.ch/en/winter-activities/skiing-snowboarding). Lifts: status page says '16 of 23 lifts in operation' (23 = lifts listed for Saas-Fee; Wikipedia says 22). Altitude: Wikipedia (village 1,800 m, top elevation 3,600 m); official site only confirms snow station 'Saas-Fee At 1'800m' and Allalin '3'500 m a.s.l.'. CAR WARNING: OSRM route goes via the Furka pass road (closed in winter); real winter route needs Furka or Lötschberg car train, so time likely underestimated. Train trip ends with PostBus 511 from Visp.",
+   "imis": {
+    "stations": [
+     {
+      "code": "SAA4",
+      "label": "Gibidum",
+      "elevation": 2680,
+      "distance_km": 4.4
+     },
+     {
+      "code": "SAA5",
+      "label": "Mälliga",
+      "elevation": 2952,
+      "distance_km": 7.0
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  },
+  {
+   "id": "verbier",
+   "name": "Verbier (4 Vallées, Verbier sector)",
+   "location": {
+    "lat": 46.0912,
+    "lon": 7.2529,
+    "place": "Les Ruinettes (mid-station above Verbier)",
+    "source": "https://www.openstreetmap.org/node/250155143"
+   },
+   "altitude": {
+    "base": 1500,
+    "top": 3330,
+    "source": "https://verbier4vallees.ch/en/about-us/factsheet"
+   },
+   "pistes_km": {
+    "value": 106,
+    "source": "https://verbier4vallees.ch/en/ski-resort"
+   },
+   "lifts": {
+    "value": 33,
+    "source": "https://verbier4vallees.ch/en/ski-resort"
+   },
+   "official_site": "https://verbier4vallees.ch/en",
+   "snow_report_url": "https://verbier4vallees.ch/en/useful-information/live-information-winter",
+   "webcams": [
+    "https://verbier4vallees.ch/en/useful-information/webcams"
+   ],
+   "day_pass": {
+    "chf": 86,
+    "note": "adult (born 1950-2001), 1 day Verbier - Tzoumaz, cash-desk price, valid 12 Dec 2026 to 25 Apr 2027 (winter 26-27); online -10% if bought at least 10 days ahead; 1 day 4 Vallées = CHF 94; earlier 'Start of the season' 1 day Verbier = CHF 69",
+    "checked": "2026-12-18",
+    "source": "https://verbier4vallees.ch/en/useful-information/prices-winter"
+   },
+   "car": {
+    "km": 270,
+    "min": 192,
+    "to": "Le Châble gondola valley station (Verbier lift base, large car park)",
+    "source": "https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;7.214622,46.078644?overview=false"
+   },
+   "train": {
+    "min": 225,
+    "station": "Le Châble VS",
+    "source": "https://transport.opendata.ch/v1/connections?from=Z%C3%BCrich%20HB&to=Le%20Ch%C3%A2ble%20VS&date=2026-12-21&time=07:30&limit=4"
+   },
+   "note": "'Verbier sector includes Verbier, La Tzoumaz-Savoleyres and Bruson ... 106 km of top-quality runs and 33 lifts' (whole 4 Vallées: 410 km). Altitude 1,500–3,330 m is the factsheet's 'Altitude of the resort' (Verbier 4Vallées; 3,330 = Mont-Fort); the Le Châble gondola base is lower (altitude not verified). Driving up to Verbier, Médran instead: 278 km / 203 min (https://router.project-osrm.org/route/v1/driving/8.5403,47.3779;7.233675,46.093622?overview=false). Gondola Le Châble–Verbier starts at Le Châble VS station.",
+   "imis": {
+    "stations": [
+     {
+      "code": "ATT2",
+      "label": "Lac des Vaux",
+      "elevation": 2550,
+      "distance_km": 2.0
+     },
+     {
+      "code": "NEN3",
+      "label": "Combatzeline",
+      "elevation": 2203,
+      "distance_km": 8.6
+     }
+    ],
+    "method": "nearest SLF IMIS stations that measure snow height (straight-line distance from the forecast point)",
+    "source": "https://measurement-api.slf.ch/public/api/imis/stations",
+    "checked": "2026-12-18"
+   },
+   "live_status": null
+  }
+ ]
+}
