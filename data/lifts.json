@@ -7,19 +7,19 @@
   "adelboden": {
    "name": "Adelboden",
    "url": "https://liftradar.eu/json/ch/adelboden.json",
-   "etag": "\"65250996a1fc593218ca3205dcbd3e98\"",
+   "etag": "\"12ea8a6e80fbbd566bc6d8866bbe4efc\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.229895+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796194+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:35:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 4,
+    "open": 2,
     "total": 12
    },
    "slopes": {
-    "open": 12,
+    "open": 4,
     "total": 40,
-    "open_km": 20.8,
+    "open_km": 5.1,
     "total_km": 56,
     "open_km_estimated": false
    },
@@ -35,19 +35,19 @@
   "andermatt-sedrun-disentis": {
    "name": "Andermatt Sedrun Disentis",
    "url": "https://liftradar.eu/json/ch/andermatt-sedrun-disentis.json",
-   "etag": "\"45601794bb2f7679609998247a22c736\"",
+   "etag": "\"1469c58ee021c784aad1ce12b49a18d3\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232411+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797680+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:29:51+01:00",
+   "lifts_updated_at": "2027-01-01T06:54:58+01:00",
    "lifts": {
-    "open": 24,
+    "open": 21,
     "total": 34
    },
    "slopes": {
-    "open": 51,
+    "open": 38,
     "total": 83,
-    "open_km": 116.7,
+    "open_km": 83.8,
     "total_km": 180,
     "open_km_estimated": true
    },
@@ -63,19 +63,19 @@
   "arosa": {
    "name": "Arosa",
    "url": "https://liftradar.eu/json/ch/arosa.json",
-   "etag": "\"1d6fe6d0312387771dc3a3d3e1a29e3a\"",
+   "etag": "\"d4a57f0c7b0242601b5be09496e153bf\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.230054+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796301+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:40:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:40:00+01:00",
    "lifts": {
-    "open": 12,
+    "open": 14,
     "total": 14
    },
    "slopes": {
-    "open": 34,
+    "open": 35,
     "total": 45,
-    "open_km": 45.2,
+    "open_km": 46.4,
     "total_km": 63,
     "open_km_estimated": false
    },
@@ -91,19 +91,19 @@
   "chaeserrugg": {
    "name": "Chäserrugg",
    "url": "https://liftradar.eu/json/ch/chaeserrugg.json",
-   "etag": "\"9fe7c74069a7f44e18b9eb4216f1e321\"",
+   "etag": "\"887dd58359fb045d3dac04a0385cb99c\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.230211+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796391+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:01:00+01:00",
+   "lifts_updated_at": "2027-01-01T08:25:00+01:00",
    "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 14
    },
    "slopes": {
-    "open": 1,
+    "open": 4,
     "total": 23,
-    "open_km": 1.5,
+    "open_km": 4.0,
     "total_km": 41,
     "open_km_estimated": false
    },
@@ -119,13 +119,13 @@
   "elm": {
    "name": "Elm",
    "url": "https://liftradar.eu/json/ch/elm.json",
-   "etag": "\"f569d9680f3b0273caa00b34479601ff\"",
+   "etag": "\"c2968fbe1eda9cd9322ce4556c033a2d\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.230493+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796564+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:31:00+01:00",
+   "lifts_updated_at": "2027-01-01T08:51:00+01:00",
    "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 6
    },
    "slopes": {
@@ -147,21 +147,21 @@
   "engelberg-titlis": {
    "name": "Engelberg-Titlis",
    "url": "https://liftradar.eu/json/ch/engelberg-titlis.json",
-   "etag": "\"c1c92e11f19e54a55a84415c5935ea30\"",
-   "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232440+01:00",
+   "etag": "\"0ce7ad5db4b2fd5579b77eb9ed0771dd\"",
+   "status": "closed",
+   "fetched_at": "2027-01-01T09:41:06.797704+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
-    "open": 6,
+    "open": 0,
     "total": 20
    },
    "slopes": {
-    "open": 3,
+    "open": 0,
     "total": 26,
-    "open_km": 15.5,
+    "open_km": 0.0,
     "total_km": 82,
-    "open_km_estimated": true
+    "open_km_estimated": false
    },
    "website": "https://www.titlis.ch",
    "sources": [
@@ -173,13 +173,13 @@
   "flumserberg": {
    "name": "Flumserberg",
    "url": "https://liftradar.eu/json/ch/flumserberg.json",
-   "etag": "\"00cb7f04fe80b2dcade503c1ea817b03\"",
+   "etag": "\"54a2316cb7b1fd428bb1364e1a6c2139\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.230645+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796636+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:34:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 8,
+    "open": 14,
     "total": 17
    },
    "slopes": {
@@ -201,13 +201,13 @@
   "grindelwald-wengen": {
    "name": "Grindelwald-Wengen",
    "url": "https://liftradar.eu/json/ch/grindelwald-wengen.json",
-   "etag": "\"7b6570418d277a9967f8208ebd4fbc34\"",
+   "etag": "\"56f5af4eceae0ca4482190d997893796\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232469+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797729+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:35:08+01:00",
+   "lifts_updated_at": "2027-01-01T09:35:03+01:00",
    "lifts": {
-    "open": 12,
+    "open": 6,
     "total": 21
    },
    "slopes": {
@@ -227,13 +227,13 @@
   "hoch-ybrig": {
    "name": "Hoch Ybrig",
    "url": "https://liftradar.eu/json/ch/hoch-ybrig.json",
-   "etag": "\"91230a7637b7d1a8f4786e7cb035cd16\"",
+   "etag": "\"9c2b100bcab01fe9cc4879227abc85c8\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.230892+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796766+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T12:57:00+01:00",
+   "lifts_updated_at": "2027-01-01T08:56:00+01:00",
    "lifts": {
-    "open": 10,
+    "open": 12,
     "total": 13
    },
    "slopes": {
@@ -255,13 +255,13 @@
   "jakobshorn": {
    "name": "Jakobshorn",
    "url": "https://liftradar.eu/json/ch/jakobshorn.json",
-   "etag": "\"a9b877e372cc1526bd8a2e4c61b6b728\"",
+   "etag": "\"b6e65205324ee28d0cc28e8a896d4ab3\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232611+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797812+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
-    "open": 8,
+    "open": 9,
     "total": 10
    },
    "slopes": {
@@ -281,19 +281,19 @@
   "laax": {
    "name": "Laax",
    "url": "https://liftradar.eu/json/ch/laax.json",
-   "etag": "\"e2371894b97e0bb405e7a1f12163358e\"",
+   "etag": "\"5f84c4a2ab0e1d11a9a48c9f2a1cb383\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231102+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796893+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:42:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:36:00+01:00",
    "lifts": {
-    "open": 4,
+    "open": 28,
     "total": 32
    },
    "slopes": {
-    "open": 67,
+    "open": 98,
     "total": 145,
-    "open_km": 78.4,
+    "open_km": 126.3,
     "total_km": 216,
     "open_km_estimated": true
    },
@@ -309,11 +309,11 @@
   "lenk": {
    "name": "Lenk",
    "url": "https://liftradar.eu/json/ch/lenk.json",
-   "etag": "\"790b78a1727f8c9c227020483be84837\"",
+   "etag": "\"56d9954ece8fbb6f5d98be3eef4412a4\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231159+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796930+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:30:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
     "open": 8,
     "total": 18
@@ -337,11 +337,11 @@
   "lenzerheide": {
    "name": "Lenzerheide",
    "url": "https://liftradar.eu/json/ch/lenzerheide.json",
-   "etag": "\"71d03cc2fd043657a0d4543050eb5c39\"",
+   "etag": "\"3a5128b2ebe894a9afb31877fdd6fe00\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231189+01:00",
+   "fetched_at": "2027-01-01T09:41:06.796951+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:30:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
     "open": 28,
     "total": 29
@@ -365,9 +365,9 @@
   "madrisa": {
    "name": "Madrisa",
    "url": "https://liftradar.eu/json/ch/madrisa.json",
-   "etag": "\"c39f635c1855fcc1d270a3869e824188\"",
+   "etag": "\"bd43741e475755c1bfcf0b5ca26d5b38\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232636+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797829+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
@@ -391,19 +391,19 @@
   "meiringen-hasliberg": {
    "name": "Meiringen-Hasliberg",
    "url": "https://liftradar.eu/json/ch/meiringen-hasliberg.json",
-   "etag": "\"355c91a067f9e4ee86d8aa381a5c9e33\"",
+   "etag": "\"b45cfe9612a631b439903199a60dea4b\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231409+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797077+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:30:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 10,
+    "open": 13,
     "total": 16
    },
    "slopes": {
-    "open": 6,
+    "open": 10,
     "total": 23,
-    "open_km": 13.2,
+    "open_km": 25.7,
     "total_km": 61,
     "open_km_estimated": false
    },
@@ -419,19 +419,19 @@
   "melchsee-frutt": {
    "name": "Melchsee-Frutt",
    "url": "https://liftradar.eu/json/ch/melchsee-frutt.json",
-   "etag": "\"c9272d957ec22f2a087e4038cfd5c79d\"",
+   "etag": "\"29673fab66ab89bb0a6adab8dfc61600\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231439+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797094+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:43:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 10,
+    "open": 13,
     "total": 15
    },
    "slopes": {
-    "open": 9,
+    "open": 10,
     "total": 17,
-    "open_km": 23.0,
+    "open_km": 26.0,
     "total_km": 40,
     "open_km_estimated": false
    },
@@ -447,13 +447,13 @@
   "parsenn": {
    "name": "Parsenn",
    "url": "https://liftradar.eu/json/ch/parsenn.json",
-   "etag": "\"b86ba9391c0a355eada5f190568ad1fa\"",
+   "etag": "\"6e94e925550f1de75757a8340c7a9596\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232578+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797795+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
-    "open": 16,
+    "open": 18,
     "total": 18
    },
    "slopes": {
@@ -473,13 +473,13 @@
   "pizol": {
    "name": "Pizol",
    "url": "https://liftradar.eu/json/ch/pizol.json",
-   "etag": "\"1417c96bda3422c6b3c879e4c06df2a3\"",
+   "etag": "\"38afea3acde992630aa2a49aaa7e4876\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231615+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797217+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:40:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 7,
+    "open": 10,
     "total": 12
    },
    "slopes": {
@@ -501,9 +501,9 @@
   "rinerhorn": {
    "name": "Rinerhorn",
    "url": "https://liftradar.eu/json/ch/rinerhorn.json",
-   "etag": "\"47c53d9133fa4f73ed2c8000c13be41e\"",
+   "etag": "\"19b5d05278a19f82c48edd57366e4279\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232658+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797846+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
@@ -511,9 +511,9 @@
     "total": 5
    },
    "slopes": {
-    "open": 13,
+    "open": 14,
     "total": 17,
-    "open_km": 36.4,
+    "open_km": 38.8,
     "total_km": 56,
     "open_km_estimated": false
    },
@@ -527,13 +527,13 @@
   "saas-fee": {
    "name": "Saas-Fee",
    "url": "https://liftradar.eu/json/ch/saas-fee.json",
-   "etag": "\"54c462009739a91accf27674e11742fe\"",
+   "etag": "\"eebc9be78da7cfc616d157238a2b1040\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231646+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797235+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T11:37:10+01:00",
+   "lifts_updated_at": "2027-01-01T08:01:52+01:00",
    "lifts": {
-    "open": 18,
+    "open": 20,
     "total": 23
    },
    "slopes": {
@@ -557,9 +557,9 @@
   "schatzalp": {
    "name": "Schatzalp - Strela",
    "url": "https://liftradar.eu/json/ch/schatzalp.json",
-   "etag": "\"86fffc6073de0bbcc7c0e853ff44f38a\"",
+   "etag": "\"28ca963687194a0660305f1c70c3de0e\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232679+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797862+01:00",
    "status_from": null,
    "lifts_updated_at": null,
    "lifts": {
@@ -583,13 +583,13 @@
   "soerenberg": {
    "name": "Sörenberg",
    "url": "https://liftradar.eu/json/ch/soerenberg.json",
-   "etag": "\"b294fc58ddf3283443640cf283b46eca\"",
+   "etag": "\"3c3bf2f5283711dccf4616d8b46c8b38\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231814+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797324+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:30:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 6,
+    "open": 5,
     "total": 12
    },
    "slopes": {
@@ -611,19 +611,19 @@
   "st-moritz-corviglia": {
    "name": "St. Moritz Corviglia",
    "url": "https://liftradar.eu/json/ch/st-moritz-corviglia.json",
-   "etag": "\"41d0fffd24bfe66fb90b310bd56bac1a\"",
+   "etag": "\"f761e852e28c688fe1f93aa5894626d6\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.231907+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797378+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T12:21:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:27:00+01:00",
    "lifts": {
-    "open": 13,
+    "open": 22,
     "total": 23
    },
    "slopes": {
-    "open": 23,
+    "open": 25,
     "total": 34,
-    "open_km": 116.2,
+    "open_km": 128.7,
     "total_km": 164,
     "open_km_estimated": false
    },
@@ -639,19 +639,19 @@
   "verbier": {
    "name": "Verbier",
    "url": "https://liftradar.eu/json/ch/verbier.json",
-   "etag": "\"9f6997bc051d06cf906ee3ab47227591\"",
+   "etag": "\"10908733b534f65bf8586fd91450fd83\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232137+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797510+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:44:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:43:00+01:00",
    "lifts": {
-    "open": 11,
+    "open": 12,
     "total": 17
    },
    "slopes": {
-    "open": 18,
+    "open": 17,
     "total": 28,
-    "open_km": 55.3,
+    "open_km": 48.7,
     "total_km": 103,
     "open_km_estimated": true
    },
@@ -667,19 +667,19 @@
   "wildhaus": {
    "name": "Wildhaus",
    "url": "https://liftradar.eu/json/ch/wildhaus.json",
-   "etag": "\"91b071f07acbe71acc761308d17a6523\"",
-   "status": "closed",
-   "fetched_at": "2026-12-31T13:42:03.232281+01:00",
+   "etag": "\"c801e3b19bb80b3339f73f14a4ff1cde\"",
+   "status": "open",
+   "fetched_at": "2027-01-01T09:41:06.797600+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:30:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:30:00+01:00",
    "lifts": {
-    "open": 0,
+    "open": 5,
     "total": 6
    },
    "slopes": {
-    "open": 0,
+    "open": 11,
     "total": 22,
-    "open_km": 0.0,
+    "open_km": 11.5,
     "total_km": 29,
     "open_km_estimated": false
    },
@@ -695,11 +695,11 @@
   "zermatt": {
    "name": "Zermatt",
    "url": "https://liftradar.eu/json/ch/zermatt.json",
-   "etag": "\"a821989cfa26361be4937d92530450f3\"",
+   "etag": "\"08b76dee57a37250fc4495b7f3a79e19\"",
    "status": "open",
-   "fetched_at": "2026-12-31T13:42:03.232310+01:00",
+   "fetched_at": "2027-01-01T09:41:06.797618+01:00",
    "status_from": null,
-   "lifts_updated_at": "2026-12-31T13:40:00+01:00",
+   "lifts_updated_at": "2027-01-01T09:41:00+01:00",
    "lifts": {
     "open": 25,
     "total": 36
@@ -721,5 +721,5 @@
    ]
   }
  },
- "checked_at": "2026-12-31T22:21:55Z"
+ "checked_at": "2027-01-01T10:29:54Z"
 }
